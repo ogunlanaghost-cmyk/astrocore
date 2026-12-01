@@ -1,0 +1,8 @@
+{
+  "name": "AstroCore",
+  "description": "AI-powered digital growth studio helping businesses create better content, optimize digital storefronts, manage social media, and improve visibility across Google and AI search.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
